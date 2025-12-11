@@ -1,0 +1,80 @@
+{
+  "name": "Navi Joob Adams",
+  "dateOfBirth": "2025-06-06T00:00:00.000Z",
+  "breed": "Yorkipoo",
+  "tricks": [
+    {
+      "id": "1",
+      "trick": "Sit",
+      "cue": "Sit",
+      "dateStarted": "2025-09-15T00:00:00.000Z",
+      "sessions": 30,
+      "successes": 29,
+      "goal": 50,
+      "difficulty": "Easy",
+      "lastUpdated": "2025-12-11T11:20:05.214Z",
+      "notes": "Navi learned \"sit\" in one session!"
+    },
+    {
+      "id": "2",
+      "trick": "Down",
+      "cue": "Down",
+      "dateStarted": "2025-09-15T00:00:00.000Z",
+      "sessions": 15,
+      "successes": 14,
+      "goal": 50,
+      "difficulty": "Easy",
+      "lastUpdated": "2025-12-11T11:20:05.214Z",
+      "notes": "Came very naturally - learned this in one session too!"
+    },
+    {
+      "id": "3",
+      "trick": "Stay",
+      "cue": "Stay",
+      "dateStarted": "2025-12-09T11:31:46.704Z",
+      "sessions": 3,
+      "successes": 2,
+      "goal": 60,
+      "difficulty": "Medium",
+      "lastUpdated": "2025-12-11T11:20:05.214Z",
+      "notes": "This is a very tricky one for a wriggly little puppy!"
+    },
+
+    {
+      "id": "4",
+      "trick": "High Five",
+      "cue": "High five",
+      "dateStarted": "2025-12-04T11:33:48.986Z",
+      "sessions": 4,
+      "successes": 4,
+      "goal": 30,
+      "difficulty": "Medium",
+      "lastUpdated": "2025-12-11T11:20:05.214Z",
+      "notes": ""
+    },
+    {
+      "id": "5",
+      "trick": "High Ten",
+      "cue": "Gimme ten",
+      "dateStarted": "2025-12-07T00:00:00.000Z",
+      "sessions": 30,
+      "successes": 5,
+      "goal": 40,
+      "difficulty": "Hard",
+      "lastUpdated": "2025-12-11T11:20:05.214Z",
+      "notes": "Navi was learning this at the same time as high-five and sometimes confuses the two."
+    },
+    {
+      "id": "5",
+      "trick": "Wait",
+      "cue": "Wait",
+      "dateStarted": "2025-11-15T00:00:00.000Z",
+      "sessions": 30,
+      "successes": 20,
+      "goal": 100,
+      "difficulty": "Hard",
+      "lastUpdated": "2025-12-11T11:20:05.214Z",
+      "notes": "This is reserved for crossing roads. The release word is \"okay\", and she will dart across!"
+    }
+  ]
+}
